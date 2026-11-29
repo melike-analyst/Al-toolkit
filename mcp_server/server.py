@@ -1,5 +1,5 @@
 """
-gulliver-liveops-mcp: a small MCP server that lets an agent explore a
+liveops-mcp: a small MCP server that lets an agent explore a
 mobile-game live-ops SQLite database safely.
 
 Tools exposed:
